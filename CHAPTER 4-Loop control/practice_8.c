@@ -4,7 +4,7 @@ int main()
 {
     int i = 1, factiourial = 1;
     int n;
-    printf("Enter The Value Of factiourial :\n");
+    printf("Enter The one Value Of factiourial :\n");
     scanf("%d",& n);
     for (i = 1; i <= n; i++)
     {
